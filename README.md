@@ -140,7 +140,7 @@ Fitur utama:
 ![PUT /todos/:id](./ss/put-todos.png)
 
 **DELETE /todos/:id**  
-![DELETE /todos/:id](./ss/put-todos.png)
+![DELETE /todos/:id](./ss/delete-todos.png)
 
 ---
 
