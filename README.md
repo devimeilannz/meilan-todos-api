@@ -101,7 +101,7 @@ Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
 
 ## 1) Identitas
 - **Nama:** Meilan  
-- **Kelas:** X RPL 1  
+- **Kelas:** XI RPL 1  
 
 ---
 
